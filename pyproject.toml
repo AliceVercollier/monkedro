@@ -16,6 +16,7 @@ dependencies = [
     "jupyterlab>=3.0",
     "notebook",
     "kedro~=1.9.0",
+    "kedro-datasets[pandas-csvdataset,pandas-parquetdataset]>=10.0.0",
 ]
 
 [project.scripts]
