@@ -12,3 +12,11 @@ ventes:
   filepath: data/01_raw/ventes.csv
   load_args:
     parse_dates: [date]
+
+ventes_clean:
+  type: pandas.ParquetDataset
+  filepath: data/02_intermediate/ventes_clean.parquet
+
+ventes_enrichies:
+  type: pandas.ParquetDataset
+  filepath: data/03_primary/ventes_enrichies.parquet
